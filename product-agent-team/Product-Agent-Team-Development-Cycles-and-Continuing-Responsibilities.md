@@ -1,4 +1,4 @@
-# 研发轮次的边界与连续责任
+# Development Cycle 与 Continuing Responsibility
 
 一款资料申报产品分两次开放。第一次，员工能提交申请，服务台可以查询处理结果。第二次，员工可以自己查到结果。第一次开放后，团队已经交出了能用的产品。假如第二次开放永远不会发生，接收方能否按原约定说“这项研发已经交清”？
 
@@ -14,7 +14,7 @@
 
 有两种比较会导向不同的行动。**用当时的有效要求比较当时的实际表现**，可以识别违约或尚未兑现的结果。**用改变前后的实际表现互相比较**，才知道改善了什么。若申报系统一直承诺显示最终处理结果，却把“已收件”显示为“已办结”，修正提示会改变产品行为，原有义务一直未变。反过来，自助查回的要求已对某部门生效，入口却仍然只能提交，义务已经改变，实际能力尚未跟上。
 
-[产品能力](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-Product-Model-Scope-and-Increments)可以跨许多版本持续存在。一项能力常由多条需求共同规定，一条“仅本人可查询”的要求又约束网页、服务台和将来的新入口。某次改变可能同时影响它们。能够单独验证一条需求，只说明这条判断可以独立作出。能否就此交付，取决于接收方能否依靠已有部分和新增部分取得约定的完整结果。
+[Product Capability](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-Product-Model-Scope-and-Increments)可以跨许多版本持续存在。一项能力常由多条需求共同规定，一条“仅本人可查询”的要求又约束网页、服务台和将来的新入口。某次改变可能同时影响它们。能够单独验证一条需求，只说明这条判断可以独立作出。能否就此交付，取决于接收方能否依靠已有部分和新增部分取得约定的完整结果。
 
 同一个改变也可以从交付侧辨认。**版本**指明某个对象的具体形态，**候选**把拟交验的制品、配置和依赖确定下来，**增量**表明与已有产品共同工作后增加了什么可用结果。**发布物**说明选取了哪些组成，**部署**说明把哪些组成放到了哪个环境，**开放**还要说明哪些人实际具备使用条件。一个增量可以提前交用，一次发布也可同时包含旧版修复和新能力。没有哪一种计数天然等于研发轮数。
 
@@ -26,9 +26,7 @@
 
 **依赖有方向。** 后来的自助查回依赖早先的申报能力，早先的申报却可能依靠获认可的代查服务长期成立。反过来，两项责任即使可以各自结清，共用数据结构的改变也可能要求联合核验、共同放行。交付责任的边界取决于有效约定，联合验证的范围取决于实际依赖。
 
-![预约示例。两次发布相同，最初承诺全程自助时第一次仍欠取消，允许稳定代办且另行决定新增自助时两项可以分别结束。](https://raw.githubusercontent.com/wiki/irideas/chatgpt-plugin-product-agent-team/product-agent-team/assets/cycle-boundaries.png)
-
-*图 1　两次交付可以兑现一项承诺，也可以分别履行两项承诺。* 图中横向表示发布先后，纵向比较两种原始约定。甲的空心点表示仍有欠项，后一个实心点表示可以评价整体。乙的两个实心点各有接收依据。这里假设代办确实符合约定，且后续自助取消已经另行决定。图上的分界本身不能证明这两项事实。
+**同两次交付，改变的是需要共同判断的承诺。** 若原承诺含全程自助，第一次只交申请入口时不能宣布完成；若原承诺只含可实际使用的稳定代办，后取得独立 Mandate 的自助能力可以另行判断。第二案必须真实符合原约定并有新决定，Release 数或版本名不破此界。
 
 有时几种划分都合理。早点交用可以提前知道代查需求有多大，也可能多承担几个月的双渠道支持、记录核对和过渡成本。如果代查岗位即将撤销，原本可独立持续的安排就失去了前提。团队可以据这些事实提出新的范围选择。改变原先承诺给谁、交到哪里或允许的投入，须由相应有权者决定。不得把后来同意的过渡办法倒填成最初约定。
 
@@ -38,13 +36,13 @@
 
 [《Scrum Guide》2020 年版的 Sprint](https://scrumguides.org/scrum-guide.html#the-sprint)是为期一个月或更短的固定长度事件，前一 Sprint 结束后下一 Sprint 随即开始。在不危及 Sprint Goal、不降低质量的条件下，随着认识加深，范围可以与 Product Owner 澄清和重新商定。目标过时时，只有 Product Owner 有权取消该 Sprint。这里的权力针对 Scrum 中的特定事件，产品合同、服务责任及试点的终止权另有依据。
 
-[同版对 Increment 的定义](https://scrumguides.org/scrum-guide.html#increment)要求增量可用，经过充分验证，能与以前的增量共同工作，并满足完成定义（Definition of Done）。一个 Sprint 可形成多个增量，增量可以在 Sprint 结束前交付。[Sprint Review](https://scrumguides.org/scrum-guide.html#sprint-review)让团队和相关方检视结果、共同考虑调整。释放价值无须等到这次评审。若产品本身另有正式开放许可或接收条件，这些条件依然适用。
+[同版对 Increment 的定义](https://scrumguides.org/scrum-guide.html#increment)要求增量可用，经过充分验证，能与以前的增量共同工作，并满足 Definition of Done（Definition of Done）。一个 Sprint 可形成多个增量，增量可以在 Sprint 结束前交付。[Sprint Review](https://scrumguides.org/scrum-guide.html#sprint-review)让团队和相关方检视结果、共同考虑调整。释放价值无须等到这次评审。若产品本身另有正式开放许可或接收条件，这些条件依然适用。
 
 因此，员工已经能提交申请的增量可以先交用。若共同承诺还包括独立查回，Sprint 如期结束，原交付责任仍延续。若两项各自完整的改变在同一个 Sprint 达到各自终点，也无需等下一次时间盒才承认其中一项已完成。**时间盒回答何时检视和调整，增量回答哪些成果已经可用，轮次回答哪一项整体责任履行到了哪里。**
 
 ### AWS 样例中，Cycle 的指向随所作判断而变
 
-AWS Samples 的 AI‑PDLC 手册在固定版本 `55797ac5` 中，从不同位置描述了“下一轮”和“本轮”。这些用法提供了比一条环形箭头更具体的依据。
+AWS Samples 的 AI-PDLC 手册在固定版本 `55797ac5` 中，从不同位置描述了“下一轮”和“本轮”。这些用法提供了比一条环形箭头更具体的依据。
 
 - [阶段总览](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/README.md#L5-L13)和[迭代章](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/README.md#L3-L11)把运行后的实证和经过验证的认识带回发现。Iterate 是评价与取舍的一类工作。一次短迭代可以反复改进同一候选，形成的经验也可以服务几项后续改变。
 - [更新后的路线图](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/updated-roadmap.md#L15-L27)展望随后一至三轮的主题和结果。[后续投入决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/outcomes/portfolio-investment-decision.md#L11-L38)则保留停止、转向和加大投入的选择。路线图上的下一轮可能已有明确方向，却尚待执行许可，也可能最终不发生。
@@ -55,7 +53,7 @@ AWS Samples 的 AI‑PDLC 手册在固定版本 `55797ac5` 中，从不同位置
 
 ## 两次试验何时需要两段独立的历史
 
-产品目标说明希望达到的状态，范围说明要交付和保护什么，[研发委托](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-Product-Team-Project-and-Mandate)说明谁在何种限制下承担，投入决定说明可动用什么，接受条件说明怎样才可接收。即便五者全都明确，仍然可以用完全相同的条件试两次。能否区分两次试验、能否区分两项试点、是否需要另设一种叫 Cycle 的领域对象，答案可以各不相同。
+Product Goal 说明希望达到的状态，范围说明要交付和保护什么，[研发委托](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-Product-Team-Project-and-Mandate)说明谁在何种限制下承担，投入决定说明可动用什么，接受条件说明怎样才可接收。即便五者全都明确，仍然可以用完全相同的条件试两次。能否区分两次试验、能否区分两项试点、是否需要另设一种叫 Cycle 的领域对象，答案可以各不相同。
 
 ### 同一候选、同样两次验证，只改变第一次停止决定的对象
 
@@ -65,9 +63,16 @@ AWS Samples 的 AI‑PDLC 手册在固定版本 `55797ac5` 中，从不同位置
 
 **情形乙　有权者终止整项试点。** 终止依适用规则生效，针对第一次试点的继续取样许可随之失效。长期委托仍在，新试点依其规定另行成立并正式承接同样目标。第二次验证履行的是这份新承诺。第一次应保留为“提前终止，未取得合格评价”，第二次可以按自己的条件结束。第一批已收资料怎样处置、向谁更正误告、谁接手未完事项，仍要按第一次试点的依据落实。若还没有新承诺，不能凭相同目标或闲置预算自行续做。
 
-![同一候选两次试验。仅排除第一批样本时原试点延续，终止原试点后另行获准时两项试点分别评价。](https://raw.githubusercontent.com/wiki/irideas/chatgpt-plugin-product-agent-team/product-agent-team/assets/cycle-identity.png)
+```mermaid
+flowchart LR
+  accTitle: 只停当前试验，还是终止本轮试点
+  accDescr: 实际方只停止首批试验则原试点仍继续。若有权人终止本轮试点且后来另获有效承接，则两个范围的历史及余责独立。
+  A["同一候选 · 两次观测"] --> B["停首批样本 · 原 Cycle 继续"]
+  A --> C["本轮试点终止 · 处理仍有效责任"]
+  C --> D["另获 Mandate 才能另起试点"]
+```
 
-*图 2　决定作用于哪一层，就在哪一层区分历史。* 图以周期预约试点为例。上方箭头表示试验先后，中间箭头表示原责任延续，下方虚线表示终止与重新承接之间的界限。图中的第二次结果可用于推广评议，不授予推广权。
+*受理新试点不更改旧结论，也不授予向真实人群推广的 Authority。*
 
 在首批试验停下、尚无后续决定的时点，差别尤其清楚。甲可以在原有条件内继续补证，乙只能按终止安排处置这项试点的余项，直到新承诺生效。事后看到同样两份报告，很容易漏掉这段权限差异。
 
@@ -87,7 +92,7 @@ AWS Samples 的 AI‑PDLC 手册在固定版本 `55797ac5` 中，从不同位置
 
 ## 首版、迭代和修复怎样共用九阶段的专业知识
 
-[AI‑PDLC 九阶段](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-AI-PDLC-Phases-and-Professional-Outcomes)解释哪些专业问题值得回答。一次具体研发需要新取得哪些依据，取决于起点、变化和终点。授权生效使团队可以在许可范围内行动，取得必要条件并实际开展工作才支持“已经开始”。已有材料能够回答某个问题时，仍须知道回答针对哪个对象。
+[AI-PDLC 九阶段](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-AI-PDLC-Phases-and-Professional-Outcomes)解释哪些专业问题值得回答。一次具体研发需要新取得哪些依据，取决于起点、变化和终点。授权生效使团队可以在许可范围内行动，取得必要条件并实际开展工作才支持“已经开始”。已有材料能够回答某个问题时，仍须知道回答针对哪个对象。
 
 ### 起点不同，专业判断从不同地方展开
 
@@ -105,11 +110,9 @@ AWS Samples 的 AI‑PDLC 手册在固定版本 `55797ac5` 中，从不同位置
 
 **返回到哪一处，取决于反例推翻了哪项依据。** 实现违背清楚的设计，就修正实现并验证。设计无法表达有效规则，就重开设计及依赖它的判断。用户真正需要的结果与原先理解不符，就重新检视需要和范围。收回某份意见、将软件切回旧版、停止整轮研发各有对象。前两项可以在原承诺继续履行时发生。整轮是否暂停或终止要看相应有效决定，切回旧版也不能撤销已经发生的业务动作。
 
-![预约产品中的旧版修复和新版开发并行。旧请求误取消新预约的反例可供两项工作共用，补丁恢复与新组合符合要分别验证。](https://raw.githubusercontent.com/wiki/irideas/chatgpt-plugin-product-agent-team/product-agent-team/assets/pdlc-rounds.png)
+**旧版恢复与新版开发可以并行。** 共用一条关于迟到请求的反例，可用来重新质疑两个组合。但旧版是否恢复、新组合是否符合、是否实际 Launch 各需自己的原件，不用一边的通过替另一边承担。
 
-*图 3　同一反例可以立刻改变两项工作，验证结论各有范围。* 横向是时间，最上行是实际在用版本，下面两行分别承担旧版恢复与新增周期预约。橙色箭头表示同一身份规则约束两项设计。新版可以立即吸收故障事实，无需等补丁上线。下行到达验证，不表示新版已经开放。
-
-图中旧请求指向已取消的预约甲。同一时段后来已有预约乙，若重放旧请求后乙消失了，接口再回一次“成功”也不能证明正确。修复需要确认乙仍然存在、正常取消仍然有效，还要查明先前误取消的记录如何恢复。新版另需证明乙属于一组预约时，单次与整组操作不会混淆。若两项最终合并发布，还须取得合并后实际组合的证据。暂不开放新增能力时，隔离条件也须能在真实入口成立。
+这个合成例中的旧请求指向已取消的预约甲。同一时段后来已有预约乙，若重放旧请求后乙消失了，接口再回一次“成功”也不能证明正确。修复需要确认乙仍然存在、正常取消仍然有效，还要查明先前误取消的记录如何恢复。新版另需证明乙属于一组预约时，单次与整组操作不会混淆。若两项最终合并发布，还须取得合并后实际组合的证据。暂不开放新增能力时，隔离条件也须能在真实入口成立。
 
 [ISTQB CTFL 4.0.1 §§2.2.3、2.3](https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=30)分别讨论确认原缺陷修复、回归检查不良影响及维护测试范围。风险、系统规模和变化规模会影响检查重点。若本产品已采用 [AWS 样例对确切候选运行完整回归集的要求](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/regression-test-results.md#L15-L27)，换了候选就要取得新候选的相应结果。用例、反例和前提未变的推理仍可复用。旧实测只有在有效约定允许且有依据证明仍覆盖当前判断时才能沿用。影响无法界定时，保留未知，不能把“没发现差异”写成“已证相同”。
 
@@ -151,10 +154,12 @@ AWS 样例把[放行决定](https://github.com/aws-samples/sample-claude-code-ag
 
 - **尚欠的结果。** 已知必须兑现的部分仍缺，除非按有效决定改变或终止相应义务，否则依原安排继续。允许分批接收时，各部分实际收到了什么要能分别说明。把欠项写入以后考虑的建议，不会改变原来的效力。
 - **已经发生的后果。** 一笔在切换前收件、切换后审结的申请，归谁继续办理、按哪项规则处理、由哪个入口答复，取决于适用的过渡条件。软件回退后，已经写入的记录和发出的答复未必随之回退。误告、补办和争议必须各有实际承担者。
-- **正常服务和退出安排。** 新承担者需要拿到对应用途的资料、权限与支持，能识别问题、处置例外并按约恢复。指定了人、给了账号或交出清单，只能各自证明一部分。责任转移尚未生效时，原支持安排继续。原方已无法履行时，应明确实际空缺及有权安排补位的一方。试点的临时权限按约届满或收回，投入按实际使用情况结算。继续处理遗留事项所需的权限要有依据，不能默认为原权限无限延续。
+- **正常服务与临时支持的责任。** 新承担者需要拿到对应用途的资料、权限与支持，能识别问题、处置例外并按约恢复。指定了人、给了账号或交出清单，只能各自证明一部分。责任转移尚未生效时，原支持安排继续。原方已无法履行时，应明确实际空缺及有权安排补位的一方。试点的临时权限按约届满或收回，投入按实际使用情况结算。继续处理遗留事项所需的权限要有依据，不能默认为原权限无限延续。
 
-[项目结项归档的 AWS 样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/closed-project-archive.md#L11-L27)要求交接未完事项，也允许持续进行、没有项目结项的加速首版省去这项正式归档。这里可以看出，结束一个项目和维持产品服务能够同时成立。承诺本身要求完成补救才能收尾时，把补救责任交给别人仍不足以报完成。若允许将后续支持转入常态运行，则以接手实际成立的范围为准。
+[Project 收尾归档的 AWS 样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/closed-project-archive.md#L11-L27)要求交接未完事项，也允许持续进行、没有 Project 收尾的加速首版省去这项正式归档。这里可以看出，结束一个项目和维持产品服务能够同时成立。承诺本身要求完成补救才能收尾时，把补救责任交给别人仍不足以报完成。若允许将后续支持转入常态运行，则以接手实际成立的范围为准。
 
 后来发现首版验收遗漏了必须支持的入口，原接受决定曾经作出这一事实仍保留。原专业意见要按反证限定，受影响的接受与开放决定由相应有权者复核，现场影响由实际责任方处理。采用一次维护修复还是另行承担恢复专项，不能替代对原判断的更正。
 
 **最能检验轮次划分的，是停下其中一项以后会发生什么。** 哪项许可随之失效，哪部分结果仍可依靠，谁还可以要求补交，谁仍在为已有用户服务？能从有效约定、真实接收和履行证据得到这些答案，轮次就有了清楚的边界。
+
+[回到 Professional Reference](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-Professional-Reference) · [Glossary](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-Glossary)

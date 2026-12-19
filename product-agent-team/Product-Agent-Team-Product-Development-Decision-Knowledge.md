@@ -1,28 +1,28 @@
-# 产品研发决定与决策知识
+# Decision Knowledge：Proposal、Approval 与 Acceptance
 
 一份评估报告建议暂不开放。接收方认可了报告，研发方采纳了其中的设计改进，负责开放的人还没有表态。此时，评估委托可以已经履行，设计依据也可以已经改变，开放问题仍待决定。把三者合写成“评审通过”，下一位读者就无法判断究竟可以依据什么继续。
 
 **研发决定**是有权者在职责或授权范围内，对具体产品研发事项作出的明确取舍。**决策**指比较、判断和作出取舍的活动，**决定**指选出的结论，**决定记录**是保存这件事的材料。**决策知识**还包括当时为何需要选择、凭什么这样选、放弃了什么、哪些前提至今仍成立，以及什么新事实值得重新考虑。
 
-在 AI-PDLC 描述的产品开发生命周期中，发现阶段的一项取舍可能只改变研究投入，定义阶段的决定可能改变用户有权得到的结果，设计阶段的决定则可能改变由哪个系统保证这一结果。运行时发现的反例，可以迫使先前的架构选择重新接受审视，原有用户承诺却仍然有效。理解一项决定，关键在于辨认**它改变了谁对什么对象的哪一项权利、义务或判断依据**。
+在 AI-PDLC 描述的 PDLC 中，发现阶段的一项取舍可能只改变研究投入，定义阶段的决定可能改变用户有权得到的结果，设计阶段的决定则可能改变由哪个系统保证这一结果。运行时发现的反例，可以迫使先前的架构选择重新接受审视，原有用户承诺却仍然有效。理解一项决定，关键在于辨认**它改变了谁对什么对象的哪一项权利、义务或判断依据**。
 
 ## 提案和建议供人取舍，批准和接受各有对象
 
 五个概念处在不同层次。提案与建议都可以参与决策。决定包括肯定、拒绝、暂缓、撤销等取舍。批准描述一种肯定的决定，交付语境中的正式接受则说明接收方认可哪项履约结果。它们没有固定的先后次序。
 
-| 概念 | 谁在判断什么 | 由此能够成立的结论 |
-|---|---|---|
-| **提案 Proposal** | 提出人说明希望改变什么、涉及何种范围、有哪些选项，请谁决定什么 | 有了可供审议的主张。提案中的拟议条款尚不能据此约束现有产品。 |
-| **建议 Recommendation** | 专业人员依据目标、约束、证据与代价说明倾向哪种选择 | 在所述前提下有理由选择某个方案，也可能有理由维持原状。建议者的专业资格不授予采纳权。 |
-| **决定 Decision** | 有权者或约定的共同决定方对确切事项作出取舍 | 能说明选定、排除或推迟了什么。何时产生效力、落实到哪里，仍有各自的条件。 |
-| **批准 Approval** | 批准者在权限内肯定某项请求、某版方案或某个动作 | 该对象可以按决定规定的范围和条件采用或执行。批准设计本身不授权开放。 |
-| **接受 Acceptance** | 约定的接收方或其授权代表依据接受条件，认可指定版本的全部或部分交付 | 在认可的范围内可以计入履约。收到了材料、完成了检查，都不足以单独证明正式接受。 |
+
+- **提案 Proposal**｜谁在判断什么：提出人说明希望改变什么、涉及何种范围、有哪些选项，请谁决定什么；由此能够成立的结论：有了可供审议的主张。提案中的拟议条款尚不能据此约束现有产品。
+- **建议 Recommendation**｜谁在判断什么：专业人员依据目标、约束、证据与代价说明倾向哪种选择；由此能够成立的结论：在所述前提下有理由选择某个方案，也可能有理由维持原状。建议者的专业资格不授予采纳权。
+- **决定 Decision**｜谁在判断什么：有权者或约定的共同决定方对确切事项作出取舍；由此能够成立的结论：能说明选定、排除或推迟了什么。何时产生效力、落实到哪里，仍有各自的条件。
+- **批准 Approval**｜谁在判断什么：批准者在权限内肯定某项请求、某版方案或某个动作；由此能够成立的结论：该对象可以按决定规定的范围和条件采用或执行。批准设计本身不授权开放。
+- **接受 Acceptance**｜谁在判断什么：约定的接收方或其授权代表依据接受条件，认可指定版本的全部或部分交付；由此能够成立的结论：在认可的范围内可以计入履约。收到了材料、完成了检查，都不足以单独证明正式接受。
+
 
 同一个人可以既提出又决定。即使发言者有权批准，“我倾向这个方案”也可能只是在说明理由。反过来，若接收方同时有权批准使用，明确表示“确认第 3 版符合约定，接受本次交付并准予在甲馆试用”，一次表态就可以同时产生接受和批准两种效力。再向乙馆开放，仍须有覆盖乙馆的依据。
 
 “接受”还可能指采纳一项设计主张，或同意在限定期限内承担某项剩余风险。前者改变设计依据，后者改变风险的处置方式。接受风险不会消除缺陷，也无法豁免决定人无权改变的义务。**一份报告可以因准确证明候选不合格而获接受，受检候选同时被拒收。**
 
-这里借鉴 [OMG DMN 1.5 对决策活动和结果的区分](https://www.omg.org/spec/DMN/1.5/PDF#page=20)、IIBA 对[比较方案并提出建议](https://www.iiba.org/globalassets/business-analysis-resources/the-business-analysis-standard/files/the-business-analysis-standard.pdf#page=51)与[批准需求和设计](https://www.iiba.org/globalassets/business-analysis-resources/the-business-analysis-standard/files/the-business-analysis-standard.pdf#page=41)的分工，以及 [PM² 对批准和交付接受的说明](https://pm2.europa.eu/pm2-methodologies/pm2-glossary_en)。上表给出 Product Agent Team 对这些概念的用法。
+这里借鉴 [OMG DMN 1.5 对决策活动和结果的区分](https://www.omg.org/spec/DMN/1.5/PDF#page=20)、IIBA 对[比较方案并提出建议](https://www.iiba.org/globalassets/business-analysis-resources/the-business-analysis-standard/files/the-business-analysis-standard.pdf#page=51)与[批准需求和设计](https://www.iiba.org/globalassets/business-analysis-resources/the-business-analysis-standard/files/the-business-analysis-standard.pdf#page=41)的分工，以及 [PM² 对批准和交付接受的说明](https://pm2.europa.eu/pm2-methodologies/pm2-glossary_en)。前面的对照给出 Product Agent Team 对这些概念的用法。
 
 ## 一项决定的边界取决于它能否单独改变
 
@@ -46,8 +46,8 @@ flowchart TB
     F["同一事实 · 资料方已确认允许使用该批资料"]
     F -->|原话甲| A["已批准试用，确认即生效"]
     F -->|原话乙| B["确认后再决定是否试用"]
-    A -->|生效条件成就| C["限定试用许可生效"]
-    B -->|重议条件成就| D["可以重议，尚无许可"]
+    A -->|生效条件成就| C["Effective Approval · 限定试用"]
+    B -->|重议条件成就| D["Reconsideration · 尚无 Approval"]
     classDef evidence fill:#E3EDFD,stroke:#37659C,color:#16375E
     classDef clause fill:#F2F5F8,stroke:#678190,color:#123347
     classDef allow fill:#DEF5EC,stroke:#17735C,color:#054D40
@@ -72,7 +72,7 @@ flowchart TB
 
 ## 今天的有效依据与昨天的决定怎样并存
 
-一次交付为何在当时获接受，应能沿接受结论找到当时的候选与配置、采用的需求基线和例外、核验事实、接收方权限与实际表态。今天的规格即使更准确，也可能已换了适用人群。一篇提案可以随实现更新，但曾经用于接受的准则须能定位到当时采纳的确切修订。仅保留一条指向“最新版”的链接，会使当年的接受失去可查的判据。
+一次交付为何在当时获接受，应能沿接受结论找到当时的候选与配置、采用的 Requirements Baseline 和例外、核验事实、接收方权限与实际表态。今天的规格即使更准确，也可能已换了适用人群。一篇提案可以随实现更新，但曾经用于接受的准则须能定位到当时采纳的确切修订。仅保留一条指向“最新版”的链接，会使当年的接受失去可查的判据。
 
 **当时的决定与当时所知应当可以复原。** 尚无实证的假设、曾被认真考虑的替代办法、反对意见与真实理由都有历史价值。后来才发现的事实，应标明事实发生与被发现的时间。没有依据还原的理由保留为未知，不能凭今天的结果补写当年的论证。
 
@@ -89,12 +89,12 @@ flowchart TB
 
 一项选择的理由，往往在实现完成后才显出价值。代码可以说明当前怎样做，测试可以说明检查了哪些行为。一个更简单的办法当初为什么被放弃，什么变化会使它重新值得考虑，通常要从另一类材料中寻找。
 
-| 载体 | 最值得保存的知识 | 单凭这份材料还不能确认什么 |
-|---|---|---|
-| **RFC（Request for Comments，征求意见稿）** | 在软件设计提案语境中，说明改变的动机、相对现状的差异、真实可选方案、代价、异议与回应。评议后指出采纳哪一稿的哪些部分，哪些细节留待决定。 | 获采纳的方向何时实现，文中的举例是否成为稳定行为。互联网 RFC 系列另有[出版类别](https://www.rfc-editor.org/info/rfc7841/)。 |
-| **ADR（Architecture Decision Record，架构决策记录）** | 保留难以逆转的系统边界、外部依赖或质量取舍。比如为何仅靠页面预检无法保证撤权生效，决定由哪一方在交出资料时再次核对，失去该依赖有何后果。 | 产品规则是否获准改变，当前接口和实际部署能否兑现原保证。 |
-| **Agent Note（长期保留的决策笔记）** | 保留接续者难从现有材料恢复的理由，尤其是很容易再次作错的选择、拒绝理由、已知后果与重议前提。既能解释架构，也能解释功能、测试或过程取舍。 | 原始授权的完整范围、适用的规格基线、哪个发行版实际带有该行为。 |
-| **Decision Log（决策日志）** | 按问题、产品能力或版本查回决定人、时点、对象、结论、出处、受影响成果与后续变动。小而完整的条目本身也能成为决定原件。 | 摘要省去的限制、未取得的共同决定、尚未观察的结果。 |
+
+- **RFC（Request for Comments，征求意见稿）**｜最值得保存的知识：在软件设计提案语境中，说明改变的动机、相对现状的差异、真实可选方案、代价、异议与回应。评议后指出采纳哪一稿的哪些部分，哪些细节留待决定。单凭这份材料还不能确认什么：获采纳的方向何时实现，文中的举例是否成为稳定行为。互联网 RFC 系列另有[出版类别](https://www.rfc-editor.org/info/rfc7841/)。
+- **ADR（Architecture Decision Record，架构决策记录）**｜最值得保存的知识：保留难以逆转的系统边界、外部依赖或质量取舍。比如为何仅靠页面预检无法保证撤权生效，决定由哪一方在交出资料时再次核对，失去该依赖有何后果。单凭这份材料还不能确认什么：产品规则是否获准改变，当前接口和实际部署能否兑现原保证。
+- **Agent Note（长期保留的决策笔记）**｜最值得保存的知识：保留接续者难从现有材料恢复的理由，尤其是很容易再次作错的选择、拒绝理由、已知后果与重议前提。既能解释架构，也能解释功能、测试或过程取舍。单凭这份材料还不能确认什么：原始授权的完整范围、适用的规格基线、哪个发行版实际带有该行为。
+- **Decision Log（决策日志）**｜最值得保存的知识：按问题、Product Capability 或版本查回决定人、时点、对象、结论、出处、受影响成果与后续变动。小而完整的条目本身也能成为决定原件。单凭这份材料还不能确认什么：摘要省去的限制、未取得的共同决定、尚未观察的结果。
+
 
 [AWS AI-PDLC 的设计评审记录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/decision-log-from-design-reviews.md#L5-L28)关注一次评审作了哪些取舍，[架构决策日志](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/decision-log.md#L5-L28)关注重要架构选择的沿革。两者可能指向同一份 ADR。若一篇架构 RFC 已明确选定方案、取舍理由、适用状态和后果，它就可以兼具 ADR 的作用。已有评审原件足以解释的局部变化，无须再复制成四篇文稿。
 
@@ -114,15 +114,13 @@ DSH 的 [Agent Notes 约定](https://github.com/deepseek-ai/deepseek-harness/blo
 
 DeepSeek Harness 的会话格式历史给出了一个可以交叉查证的例子。源码常量声明这个修订准备写出哪种格式。**兼容基线**固定已经确认、后续改变必须保护的格式定义。**发行登记**保存已有产品发行证据支持的格式。三项记录可能同号，也可能在不同时间改变。
 
-![DSH 会话格式记录。9 月 18 日三项为 V4、V4、V3，10 月 3 日和 12 月 17 日均为 V4、V4、V4。](https://raw.githubusercontent.com/wiki/irideas/chatgpt-plugin-product-agent-team/product-agent-team/assets/dsh-baseline-history.png)
-
-*图中每列是 2026 年的一个仓库记录节点。自上而下依次为源码写入声明、已确认的兼容基线和已登记的发布格式。横向比较，只有发行登记一行换了编号。图下的 10 月 8 日另指判据变化。*
+**固定的三项对照**按「源码声明格式 / Compatibility Baseline / 发行登记格式」排列：2026-09-18 为 V4 / V4 / V3；2026-10-03 与 2026-12-17 均为 V4 / V4 / V4。10 月 8 日另改变审查和采用判据，见下述原件。这里都不据此推哪一版本已部署。
 
 - **9 月 18 日，V4／V4／V3。** [源码常量](https://github.com/deepseek-ai/deepseek-harness/blob/0112eaf3a81b46c1a61d87ec7a0d4928314483b2/packages/core/session/src/types.ts#L89)已经声明 V4，[状态记录](https://github.com/deepseek-ai/deepseek-harness/blob/0112eaf3a81b46c1a61d87ec7a0d4928314483b2/docs/session-format-status.md#L29-L46)也确认了 V4 检查点，登记的发布格式仍是 V3。用前两项证明 V4 已经发行，或从第三项断言外部绝无 V4，都会超出该节点的证据。
 - **10 月 3 日，V4／V4／V4。** [源码声明](https://github.com/deepseek-ai/deepseek-harness/blob/7c2242847134da2ec1d5d3a324d0856576a54178/packages/core/session/src/types.ts#L89)和确认基线仍为 V4，[发行登记](https://github.com/deepseek-ai/deepseek-harness/blob/7c2242847134da2ec1d5d3a324d0856576a54178/docs/session-format-status.md#L29-L50)已有 V4 的依据。产品标签 [`dsh-v0.2.0-rc.2`](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.0-rc.2/packages/core/session/src/types.ts#L89)指向可核的写入声明。它是举证用的产品发行标识，不能据此认定首次对外发布的时刻。
 - **12 月 17 日，V4／V4／V4。** [写入常量](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/packages/core/session/src/types.ts#L93)、[已接受的格式检查点](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/docs/persistence-changes/finalized/v4.json)和[确认及发行记录](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/docs/session-format-status.md#L29-L59)仍分别可查。即使三个答案一致，要判断某个现场是否启用该制品，仍需运行版本与配置的事实。要判断某次写入，还需能与那次操作对应的实际记录。
 
-### 10 月 8 日改变了升版判据，为什么图里没有 V5
+### 10 月 8 日改变了升版判据，为什么同一发行记录没有 V5
 
 [当时的写入常量](https://github.com/deepseek-ai/deepseek-harness/blob/5c5b51257a42784d81babad9bb8abd5ccf9523fb/packages/core/session/src/types.ts#L89)仍为 V4。[10 月 8 日的决定记录](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/implemented/process/2026-10-08-session-reader-compatibility-review.md#L7-L23)把升版判断落到新旧读取程序对数据含义的处理上。结构出现差异，需要检查兼容性。仅凭结构差异，无法判断旧程序会不会错误解释数据。
 
@@ -130,6 +128,8 @@ DeepSeek Harness 的会话格式历史给出了一个可以交叉查证的例子
 
 这项决定只替代了原机制中的升版判据。[原版本机制](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/implemented/architecture/2026-08-10-session-log-version-mechanism.md#L11-L23)中沿用单一递增整数、处理未知事件和区分读写方向等决定仍然有效。已经接受的历史检查点也没有随新判据重写。**编号不变，判断依据可以改变。判断依据改变，既有保护责任仍可延续。**
 
-这个例子中的基线保护的是技术格式。产品需求基线另行确定使用者应获得的结果及其接受条件。两者值得共用的是追溯关系。读者既能从一次交付查回当时的依据，也能从一项改变辨认今天仍受影响的版本和义务。
+这个例子中的基线保护的是技术格式。产品 Requirements Baseline 另行确定使用者应获得的结果及其接受条件。两者值得共用的是追溯关系。读者既能从一次交付查回当时的依据，也能从一项改变辨认今天仍受影响的版本和义务。
 
 *工程史资料取自 [DeepSeek Harness 固定版本](https://github.com/deepseek-ai/deepseek-harness/tree/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b)及上列历史修订。仓库材料 © 2026 DeepSeek，采用 [MIT 许可](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/LICENSE)。*
+
+[回到 Professional Reference](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-Professional-Reference) · [Glossary](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-Glossary)

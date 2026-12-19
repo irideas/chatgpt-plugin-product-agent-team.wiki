@@ -1,4 +1,4 @@
-# 贯穿 AI‑PDLC 的代表性工作产物
+# 跨 Phase 的 Work Product 专业参照
 
 在 AWS 的样例中，打开“已在生产环境发布的产品”（released product in production）这一项，读到的是一份经签认的部署记录。发布人员能据它查出某批次安装了哪些制品，客服能否据它答复“您刚才查到的就是新版结果”？还差两项事实。这个人的入口当时实际连到了哪个组合，那次查询又向他显示了什么？
 
@@ -6,7 +6,7 @@
 
 ## 这组参照怎样读
 
-[AWS Samples 的 AI‑PDLC 活动总表（固定修订 55797ac）](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md)在每个阶段先列活动，再在题为 Artifacts 的清单中重列成果。按活动所链原件的目录计一次，共 286 项。其中 **233 项工作产物（Artifact）** 包括可检查的材料、代码、环境和已配置的服务等。另有 **53 项过程结果（Outcome）**，如指定要求获准、作出放行决定、运行责任已移交。《AI‑PDLC 九阶段的专业活动与成果》已逐项解释后者。
+[AWS Samples 的 AI-PDLC 活动总表（固定修订 55797ac）](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md)在每个阶段先列活动，再在题为 Artifacts 的清单中重列成果。按活动所链原件的目录计一次，共 286 项。其中 **233 项 Artifact** 包括可检查的材料、代码、环境和已配置的服务等。另有 **53 项 Outcome**，如指定要求获准、作出放行决定、运行责任已移交。《AI-PDLC 九阶段的 Activity 与成果》已逐项解释后者。
 
 一项活动可能同时留下记录、形成决定并改变现场。样例按一项主要成果归档，不能按题名里的“结果”或“已完成”猜类别。例如，研讨结论归在工作产物中，能查到分歧和决定内容。某版要求是否因此取得效力，仍取决于决定权、指向的修订及生效条件。
 
@@ -16,7 +16,7 @@
 
 ## 一、从原始材料到可适用的约束
 
-### 发现 Discover｜来电能说明问题出在哪里吗
+### Discover｜来电能说明问题出在哪里吗
 
 业务分析师在[经核实的问题陈述](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/validated-problem-statement.md)中保留用户原话、受影响人群、发生频率、现有替代办法和取样依据。产品负责人用它决定首版值得解决哪个困难，再用[成效假设](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/outcome-hypothesis.md)说明拟改变的行为、观察口径和什么证据会推翻设想。体验研究人员由此知道还应找哪些人求证。
 
@@ -24,7 +24,7 @@
 
 **同名材料的误用。** 去年的《问题陈述》来自能正常进入页面的人。它能揭示进页后的误读，却不能说明今年直接打电话的人也能找到入口。少来电也可能源于求助渠道关闭，不能单独证明用户已能自行查明进度。
 
-### 定义 Define｜哪句话可以成为测试预期
+### Define｜哪句话可以成为测试预期
 
 项目经理的[研讨结论](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/stakeholder-workshop-outcomes.md)保留出席与缺席情况、决定人、生效时间、未解决的分歧和要改动的原件。业务分析师据此核对具有决定权的来源，把已采用的要求写成[可检验的接受条件](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/testable-acceptance-criteria.md)。测试人员据同一修订推导正例、反例和边界，开发人员据此辨认必须实现的行为。
 
@@ -34,7 +34,7 @@
 
 ## 二、从设计到可重验的受检组合
 
-### 设计 Design｜一次成功响应究竟确认了什么
+### Design｜一次成功响应究竟确认了什么
 
 架构师在[接口规格](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/api-specification.md)中明确操作、输入、响应、错误和版本约束。测试人员据[随设计修订的测试方案](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-aligned-test-designs.md)，把每项预期对应到用户路径、接口行为和能区分成败的观察点。接口提供方和调用方据此决定哪些字段可用于展示，哪些情况还须查询。测试人员判断设计有没有留下足够的核对依据。
 
@@ -42,7 +42,7 @@
 
 **同名材料的误用。** 旧版《接口规格》中的成功表示已返回终态，新版允许先回查询凭号。沿用旧解释会误报。若服务还提供终态查询，可改调用方案并补延迟情形。若所有获准来源都无法证明签收，就要重议外方保证或承诺范围。没有独立服务接口的产品，可以在内部状态约定中表达同一限制，无须另造网络接口。
 
-### 策划 Plan｜哪些检查现在就有条件做
+### Plan｜哪些检查现在就有条件做
 
 测试人员的[测试计划](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/test-plan.md)说明风险、覆盖与排除项、各类测试所需的数据和环境。可靠性工程师提供的[已配置环境](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/provisioned-environments.md)让开发与验证人员实际取得入口、访问条件、依赖服务和观测渠道。两件产物合读，才能判断计划里的某种失败现在能否被发现。
 
@@ -50,7 +50,7 @@
 
 **同名材料的误用。** 《联调环境》沿用旧名称，重建后只接固定成功响应。即使计划写了超时场景，也没有相应的取证条件。若本次仅比较两种提示是否易懂，受控样本可能更合用，无须把生产环境的全部配置搬进研究。
 
-### 构建 Build｜哪次集成真正产生了这份结果
+### Build｜哪次集成真正产生了这份结果
 
 开发人员交出的[已合入主干的代码](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/merged-code-in-main-branch.md)可追到修订、评审、构建和产生的制品。测试人员的[集成测试结果](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/integration-test-results.md)把每次运行对应到构建、环境、成败、偶发异常和失败原件。开发人员用两者定位引入偏差的变化，验证人员则需要取得当时的制品、实际配置和相连服务，才能重现该组合。
 
@@ -58,7 +58,7 @@
 
 **同名材料的误用。** 两份《B 集成测试结果》都写通过，一份只接同步服务，另一份才接异步服务。前一份可支持同步组合，不能拿它补后一份缺失的观察。即使团队没有采用主干开发，只要能从实际制品还原来源和组合，仍可作同样的追溯。
 
-### 验证 Verify｜旧观察在什么范围内还能用
+### Verify｜旧观察在什么范围内还能用
 
 发布经理交出的[经核实的预发布环境](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/validated-staging-environment.md)须能辨明部署的候选、与生产的配置差异、实际连通的端点及基本检查结果。测试人员在[回归结果](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/regression-test-results.md)中把确切构建、接受条件、运行记录、失败及尚未覆盖处对应起来。就绪评议者据此判断哪些结论覆盖拟开放组合，哪些仍欠复验。
 
@@ -68,7 +68,7 @@
 
 ## 三、从部署到真实支持
 
-### 发布 Launch｜什么已经装好，谁实际得到服务
+### Launch｜什么已经装好，谁实际得到服务
 
 发布经理的[正式部署记录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/released-product-in-production.md)列明制品与依赖、部署批次和时间、开关、数据迁移及签认。测试人员以此为起点，在[生产验证](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/production-validation.md)中核对关键入口、上下游连通性和逐项观察。客户支持交出的[已启用的支持流程](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/live-support-processes.md)则要让实际求助能按渠道和紧急程度到达有能力处置的人。现场负责人据这些事实判断继续还是恢复，客服据此说明谁现在能得到什么服务。
 
@@ -79,7 +79,7 @@
 
 **同名材料的误用。** 某部门的《生产验证》来自绕过统一入口的直连地址。直连 B 正常，员工入口却仍指向旧版。能确认 B 已部署，不能报该部门已切换。小范围服务可以沿用既有支持渠道，前提是这批人确实能求助，接件人也能处理新版问题。
 
-### 运行 Operate｜故障恢复了，用户的问题解决了吗
+### Operate｜故障恢复了，用户的问题解决了吗
 
 若有效约定从开放时就要求提供支持，**即使第一位用户还没来，支持责任也已开始**。另有提前生效的准备义务，按其约定起算。常态接手尚未成立时，原责任方继续承担仍有效的部分。没有工单不能证明支持无须存在，也不必虚构一笔工单证明已值守。
 
@@ -87,7 +87,7 @@
 
 **同名材料的误用。** 上一次《事件调查报告》也叫“签收显示异常”，当时是页面缓存过期。这次业务源只返回受理，清缓存后页面仍误报。旧报告可以提供排查假设，不能直接沿用原因和结案意见。若恢复显示时员工已按错误提示停止追查，仍要核实货物去向并跟进补救。没有生产事件时，无须为平稳运行编一份事故报告。
 
-### 迭代 Iterate｜该修复已承诺的行为，还是调查新的机会
+### Iterate｜该修复已承诺的行为，还是调查新的机会
 
 产品负责人用[指标表现报告](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/kpi-performance-report.md)把实际表现与定义时的目标、人群及观察期间对齐。测试人员的[缺陷报告](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/bug-reports.md)让开发人员按同一要求、版本、配置与数据复现已知偏差。业务分析师的[持续发现记录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/ongoing-insights-feed.md)把用户观察、尚待检验的解释与后续问题分开，供产品负责人和体验研究人员判断下一项调查是否值得投入。
 
@@ -102,4 +102,6 @@
 - **收到终态事实。** 同一件货物的权威记录证实，首次有效签收发生在 10:04；收集器在 10:05 观察到这条记录。若页面在 10:03 已报签收，确实报早了。若只见 10:04 新录入或复核了一笔签收，不能据此排除更早已经生效，还要查原事件及页面当时所依的依据。
 - **受理记录迟到。** 收集器在 10:05 才看见查询服务 10:00 发出的“已受理查询”。这能说明早先的受理何时被观察到。没有签收依据，10:04 是否签收仍未知。相同告警和关联标识都补不上这项事实。
 
-[OpenTelemetry 日志数据模型](https://opentelemetry.io/docs/specs/otel/logs/data-model/)用 `Timestamp` 表达源端时钟记录的事件发生时间，源时间未知时可以缺省。`ObservedTimestamp` 表达采集系统观察到事件的时间。`TraceId` 可关联同一请求追踪中的记录。即使两个时间相等，也要先辨明事件语义。谁能确认签收、页面实际显示什么、用户困难是否解决，仍各有自己的依据。其他能保留这些区别的记录也可用，无须为此指定观测工具。
+[OpenTelemetry 日志 Data Model](https://opentelemetry.io/docs/specs/otel/logs/data-model/)用 `Timestamp` 表达源端时钟记录的事件发生时间，源时间未知时可以缺省。`ObservedTimestamp` 表达采集系统观察到事件的时间。`TraceId` 可关联同一请求追踪中的记录。即使两个时间相等，也要先辨明事件语义。谁能确认签收、页面实际显示什么、用户困难是否解决，仍各有自己的依据。其他能保留这些区别的记录也可用，无须为此指定观测工具。
+
+[回到 Professional Reference](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-Professional-Reference) · [Glossary](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-Glossary)

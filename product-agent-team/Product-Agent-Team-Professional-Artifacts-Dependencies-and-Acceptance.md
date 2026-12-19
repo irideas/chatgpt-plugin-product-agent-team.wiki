@@ -1,4 +1,4 @@
-# 专业产物、依赖与接受
+# Artifact、Outcome、Dependency 与 Acceptance
 
 一份核验报告交到接收方手里。接收方按约接受了报告，随即依据它退回了本次交验的产品。两个决定完全相容。报告准确回答了“这组制品能否兑现承诺”，答案恰好是“不能”。假如团队据此结束核验委托，可以有充分理由。假如团队承诺的是交付可用产品，接收方仍有权要求修正和复验。
 
@@ -8,9 +8,9 @@
 
 [AWS Samples 的 AI-PDLC 活动表](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L173-L175)把起草需求、评审修订和编写接受条件分列。[定义阶段](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/README.md#L17-L20)在交付成果下区分可取得的产出与决定或状态变化。本文以该样例固定修订 `55797ac5` 为参照。Product Agent Team 用以下含义解释这些术语，适用于由人、智能体或双方共同参与的工作。
 
-- **专业活动（Activity）**是为达到某项专业目的而开展的工作。“核验重试行为”描述一种活动。某位核验者在指定环境中，依据第三版要求对候选 B 执行的一次重放试验，才有实际采用的输入、发生时间、操作和观察。规程写得充分，执行仍可能遗漏关键情形。
-- **工作产物（Artifact）**是工作形成的、能够辨认并取得以供检查或使用的对象。规格修订、代码、可运行的制品组合、配置好的试验环境、评议记录都可以是产物。环境随时会变，重现某次判断所需的是当时的配置和状态依据。今天能打开同名环境，未必找得回当时的对象。
-- **过程结果（Outcome）**是与工作目的相关、可以查证的一项决定或状态。“指定代表已批准第三版用于试点”“旧入口经复核仍能履行原承诺”都是可分别检验的主张。前者取决于权限和决定效力，后者可以由现场事实证明。预期结果说明要取得什么，实际结论还可以是未达到或无法确认。
+- **Activity**是为达到某项专业目的而开展的工作。“核验重试行为”描述一种活动。某位核验者在指定环境中，依据第三版要求对候选 B 执行的一次重放试验，才有实际采用的输入、发生时间、操作和观察。规程写得充分，执行仍可能遗漏关键情形。
+- **Artifact**是工作形成的、能够辨认并取得以供检查或使用的对象。规格修订、代码、可运行的制品组合、配置好的试验环境、评议记录都可以是产物。环境随时会变，重现某次判断所需的是当时的配置和状态依据。今天能打开同名环境，未必找得回当时的对象。
+- **Outcome**是与工作目的相关、可以查证的一项决定或状态。“指定代表已批准第三版用于试点”“旧入口经复核仍能履行原承诺”都是可分别检验的主张。前者取决于权限和决定效力，后者可以由现场事实证明。预期结果说明要取得什么，实际结论还可以是未达到或无法确认。
 
 **成果**统称工作产物与取得的结果。**交付物**由交付承诺界定，可以是一件产物、一组产物，也可以要求实现并证明某种状态。为定位故障临时做的对照样本可以很有价值，是否欠接收方这一件，要查交付范围。
 
@@ -22,9 +22,9 @@
 
 **专业意见**解释这些依据按什么规则能推出什么结论，受哪些假设限制。意见可以写进报告。“已经取得符合独立性要求的意见”本身可以是一项过程结果，即使意见建议停止。决定人据此作出的取舍又是另一项结果。这样，产物有身份，观察有对象，意见有理由，决定有权源，状态有适用时段。把它们并列成五类互斥的成果，会让一份记载有效决定的报告只能归入一类，反而丢失它支持其他判断的关系。
 
-## 完成定义和接受条件各约束谁
+## Definition of Done 和接受条件各约束谁
 
-**完成定义（Definition of Done，DoD）**说明针对一个明确对象，达到什么要求后可以宣称这项工作已经完成。产物的完成定义可约束内容、质量、覆盖、复核和必要签认。结果条目的完成定义可以同时约束应成立的事实、必备依据及善后事项。**结果成立条件**专指使那句主张为真的必要事实。事实已经发生、现有证据足以确认、该条目规定的全部工作已经完成，在时间上可以分开。**接受条件（Acceptance Criteria）**说明接收方针对约定用途要求被评对象表现成什么样。产物完成、结果成立与交付接受可以引用同一条要求，结论取决于被评的是哪一个对象。
+**Definition of Done（Definition of Done，DoD）**说明针对一个明确对象，达到什么要求后可以宣称这项工作已经完成。产物的 Definition of Done 可约束内容、质量、覆盖、复核和必要签认。结果条目的 Definition of Done 可以同时约束应成立的事实、必备依据及善后事项。**结果成立条件**专指使那句主张为真的必要事实。事实已经发生、现有证据足以确认、该条目规定的全部工作已经完成，在时间上可以分开。**Acceptance Criteria**说明接收方针对约定用途要求被评对象表现成什么样。产物完成、结果成立与交付接受可以引用同一条要求，结论取决于被评的是哪一个对象。
 
 以 AWS 样例的需求和代码为例，有四个彼此关联的问题。
 
@@ -35,14 +35,14 @@
 
 ### 为什么已有两处 DoD，还要辨认接受
 
-AWS 的 [Accepted increments](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/accepted-increments.md#L11-L38) 把“增量已获接受”列为 Outcome。同一页在两个位置使用完成定义，读法决定了哪些工作能算作兑现。
+AWS 的 [Accepted increments](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/accepted-increments.md#L11-L38) 把“增量已获接受”列为 Outcome。同一页在两个位置使用 Definition of Done，读法决定了哪些工作能算作兑现。
 
 1. **进入评议的条件**约束送评对象。增量应达到自身 DoD，接受条件须可测且已满足。已知违反硬性条件的增量，可以交出失败事实供处置，不能报作正常送评条件齐备。
-2. **该页自己的 DoD**约束评议交出的记录。接受项可查日期和评议人，退回项可查理由和返回待办的去向，还有演示依据。正文将正式接受归于产品负责人和项目经理。退出信号只把获接受的增量计入完成范围。
+2. **该页自己的 Definition of Done**约束评议交出的记录。接受项可查日期和评议人，退回项可查理由和返回待办的去向，还有演示依据。正文将正式接受归于产品负责人和项目经理。Phase Exit Signal 只把获接受的增量计入完成范围。
 
 原页同时规定符合后送评、保留退回项，没有逐项解释争议怎样发生。本体系按判断时点解释这处差异。送评所凭的符合性依据可能在评议时被反例推翻，也可能被发现属于另一构建。此时应修正送评结论。即使所有退回理由、去向和必要记录都已齐备，能确认的也只是相应处置已经办结。若全部退回，本批按此计入已接受范围的增量为零。
 
-同理，[定义阶段退出决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/outcomes/define-exit-decision.md#L19-L40)允许继续、否决或暂缓，退出信号描述的是设计取得授权的分支。暂缓有充分理由且相关决定、风险与限制均已记清，评议可以结束，设计授权仍未取得。把肯定分支的后果列作所有分支共同的完成条件，连一次有效的否决都会被误报为“尚未决定”。
+同理，[Define 的 Phase End Decision](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/outcomes/define-exit-decision.md#L19-L40)允许继续、否决或暂缓，Phase Exit Signal 描述的是设计取得授权的分支。暂缓有充分理由且相关决定、风险与限制均已记清，评议可以结束，设计授权仍未取得。把肯定分支的后果列作所有分支共同的完成条件，连一次有效的否决都会被误报为“尚未决定”。
 
 ## 下游需要哪一种依赖
 
@@ -108,9 +108,16 @@ Automotive SPICE PAM [4.0](https://vda-qmc.de/wp-content/uploads/2023/12/Automot
 
 以下为假设。预约甲已经取消，后来预约乙占用了同一时段。现行要求规定，重放甲的取消请求不得撤销乙。核验者在候选 B 的指定组合上重放请求，确认乙随后被这次请求错误撤销。请求身份、前后状态、环境、实际顺序与最终记录都能复核，报告也满足约定的覆盖和独立复核要求。
 
-![重放甲的旧请求错误取消了乙。报告可以完整，候选违反条件，有权者明确退回后才有退回决定。](https://raw.githubusercontent.com/wiki/irideas/chatgpt-plugin-product-agent-team/product-agent-team/assets/completion-acceptance.png)
+```mermaid
+flowchart LR
+  accTitle: 否定报告、候选与正式退回分别成立
+  accDescr: 同一执行反例可使 Candidate 不合格，使专业报告可信，却不能替有权者作出正式退回。
+  F["Evidence · 旧请求确实误伤新对象"] --> P["Artifact · 可信否定报告可接受"]
+  F --> C["Candidate · 不符合该有效要求"]
+  C --> A["Acceptance Decision · 由有权者实际作出"]
+```
 
-*图示为一个预约反例。由同一观察分别读出报告质量、产品行为和决定效力。第三项还需要有权者的实际处置。图中连线不规定审批顺序。*
+*第三项还需当期实际决定。这不是三道审批。*
 
 保持这一份报告、受检组合和失败事实不变。假定指定接收者明确接受报告作为可靠的核验交件。只改变委托最终欠交的内容。
 
@@ -140,3 +147,5 @@ Automotive SPICE PAM [4.0](https://vda-qmc.de/wp-content/uploads/2023/12/Automot
 - **收到交件与实际承担。** [常态运行交接](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/outcomes/steady-state-operating-handoff.md#L11-L37)要求指明各项责任人，日常运行安排也须真正运转。能读到手册而不能查明争议、处置错误或取得恢复支持，仍缺承担条件。责任转移要能说明指定方取得了什么权限和能力、从何时实际接下哪部分。例如约定由新运行方处理首批争议时，任命书可证明责任安排，实际受理、判断和处置记录才能说明新运行方已经履行这项责任。若决定已生效而履职条件欠缺，应如实记录责任归属和保障缺口，不能虚报已能保障服务。
 
 假如现场已经误取消乙，恢复旧版只能改变后续软件行为。乙是否恢复、原时段是否又给了别人、谁有权解决冲突、谁继续支持存量用户，都有各自的事实和责任人。结束一次评议、一次委托或一个项目，均不会自动消除尚未解除的义务。接收方能够依赖的范围，到已经证实的交付结果为止。其余义务在有效转移或解除前，仍由原责任方承担。
+
+[回到 Professional Reference](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-Professional-Reference) · [Glossary](https://github.com/irideas/chatgpt-plugin-product-agent-team/wiki/Product-Agent-Team-Glossary)
