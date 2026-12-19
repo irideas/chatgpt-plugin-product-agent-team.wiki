@@ -41,6 +41,8 @@
 
 ## 阶段与成果的参照
 
+[固定参照附录](PDLC-AWS-Reference)保留原样例中的工作分工、材料和结果。各专业的采用、修正与例外依据仍在第一册相应专题。
+
 [四种观察视角](PDLC-03-Phases#pdlc-s048)和[专业角色分布](PDLC-03-Roles#pdlc-s057)取材于 AWS Samples 的 [AI‑PDLC 活动总表](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md)及同一固定版本的阶段说明和角色卡。以下英文名称对应样例中的原对象。样例中的主责用于解释专业贡献，不能确定某款产品的签认权。
 
 <strong>原文。</strong> AWS 样例固定在同一公开修订 `55797ac5ec31`。阶段说明给出共同目的，角色卡说明专业分担，单件定义说明该件怎样才算完成。下列产物是选读。集成、回归与部署后验证的范围见[活动空间与阶段的交叉](PDLC-04-Practices#pdlc-s115)。BPMN 2.0.2 的 Task 在所描述的过程层次上不再细分，不能据此规定一次研发委托只能有一个工作项。
@@ -74,7 +76,7 @@
 
 [要求与设计](PDLC-06-Requirements#pdlc-s146)和[基线改变](PDLC-06-Requirements#pdlc-s151)对照 [IREB CPRE 术语表](https://cpre.ireb.org/en/downloads-and-resources/glossary)、[IIBA 2025《The Business Analysis Standard》](https://www.iiba.org/globalassets/business-analysis-resources/the-business-analysis-standard/files/the-business-analysis-standard.pdf)，NASA [附录 C](https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/)、[要求管理](https://www.nasa.gov/reference/6-2-requirements-management/)、[配置管理](https://www.nasa.gov/reference/6-5-configuration-management/)及 [Fowler 对双时间历史的说明](https://martinfowler.com/articles/bitemporal-history.html)。业务分析评价要求和设计，产品验证与确认评价实际形成的对象。二者共有术语但结论不能换用。
 
-<strong>原文与缺限。</strong> IIBA 2025 §4.4.2 和 PDF 第 38、40–41 页用于要求分类、维护、变更评估与批准。NASA 在线手册 §§6.2、6.5 追到基线、变更与配置状态。IREB 的术语取自公开词条，另一本《需求管理》手册 v2.1 需登录，未取得全文，未据它规定基线手续。
+<strong>原文与缺限。</strong> IIBA 2025 §2.2 的 Business Analysis Core Concept Model（BACCM）把问题和机会都纳入 [Need](PDLC-06-Requirements#pdlc-s149b)。同版 §4.4.2 和 PDF 第 38、40–41 页用于要求分类、维护、变更评估与批准。NASA 在线手册 §§6.2、6.5 追到基线、变更与配置状态。IREB 的术语取自公开词条，另一本《需求管理》手册 v2.1 需登录，未取得全文，未据它规定基线手续。
 
 [接口与配置](PDLC-06-Architecture-and-Data#pdlc-s156)参照 [arc42 §3](https://docs.arc42.org/section-3/)、[§6](https://docs.arc42.org/section-6/)、[OpenAPI 3.1.1](https://spec.openapis.org/oas/v3.1.1.html)、[RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html)、[Google AIP-180](https://google.aip.dev/180)、[AIP-158](https://google.aip.dev/158)、[Microsoft Azure REST API Guidelines · Collections](https://github.com/microsoft/api-guidelines/blob/vNext/azure/Guidelines.md#collections)、[SemVer 2.0.0](https://semver.org/spec/v2.0.0.html)、[SLSA 1.2 Build Provenance](https://slsa.dev/spec/v1.2/build-provenance)。接口说明、版本命名与构建来源各有证据边界。[数据演进](PDLC-06-Architecture-and-Data#pdlc-s165)参照[新南威尔士州政府数字记录迁移指导](https://www.nsw.gov.au/nsw-government/recordkeeping/secure-and-store/migrating-records)、[ICO 准确性指导](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/accuracy/)、[PostgreSQL 逻辑复制](https://www.postgresql.org/docs/17/logical-replication.html)、[§29.6 冲突](https://www.postgresql.org/docs/17/logical-replication-conflicts.html)、[§29.7 限制](https://www.postgresql.org/docs/17/logical-replication-restrictions.html)，具体实现限制只按所引版本理解。
 
