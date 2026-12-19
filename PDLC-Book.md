@@ -38,6 +38,7 @@
 - [第七编 运行、演进与连续责任](PDLC-07-Operations#pdlc-s222)
 - [分类术语与定义索引](PDLC-Glossary#pdlc-s249)
 - [References · 出处与适用范围](PDLC-References#pdlc-s256)
+- [逐页宣讲附录 · 从愿望到 Web 产品与会议室预约案例](PDLC-Talks)
 
 ## 从问题进入
 
