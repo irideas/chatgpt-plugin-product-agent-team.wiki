@@ -37,6 +37,8 @@
 
 <strong>原文。</strong> W3C ORG（2014）§5.3 允许岗位独立于任职者存在，成员关系表达主体怎样参与组织。SKOS（2009）§8 的上下位是概念间的语义关系。在本书的组织模型中，不能把一个上位概念当成业务上的上级，或从某人入组推出其有权签认。
 
+[Member 换任](PDLC-02-Organization#pdlc-s023a)还借鉴两项用途不同的依据。SFIA 的岗位技能说明以岗位所需责任为准，供比较个人能力。[NIST SP 800-53 Rev. 5，PS-5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=252)针对组织内人员调任，要求复查系统与设施访问的持续需要并相应调整。本书借用按现职核对访问的原则。业务决定能否延续、Agent 能否代表某方，仍取决于具体授权。
+
 <a name="pdlc-s259"></a>
 
 ## 阶段与成果的参照
@@ -69,6 +71,10 @@
 [规范怎样生效](PDLC-04-Practices#pdlc-s107)参照 [RFC 8174 §2](https://www.rfc-editor.org/rfc/rfc8174.html#section-2)、[WCAG 2.2 §5](https://www.w3.org/TR/WCAG22/#conformance)，二者分别限定关键词及符合性要求。[方法组合](PDLC-04-Practices#pdlc-s109)吸收 OMG [Essence 1.2](https://www.omg.org/spec/Essence/1.2/PDF)、[SPEM 2.0](https://www.omg.org/spec/SPEM/2.0/PDF) 对实践贡献和上下文使用的区分。[W3C PROV-DM](https://www.w3.org/TR/2013/REC-prov-dm-20130430/)用于解释活动、使用、派生与责任。NASA [§6.8 决策分析](https://www.nasa.gov/reference/6-8-decision-analysis/)与 DeepSeek Harness 的[Agent Notes · When to write one](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/README.md)、[会话格式状态 · Sources of truth 与 Release record](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/docs/session-format-status.md)、[兼容规则 · Compatibility rules](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/docs/persistence-changes/README.md)、[写入声明 · SESSION_FORMAT_VERSION](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/packages/core/session/src/types.ts)用于[决定知识](PDLC-05-Decisions#pdlc-s133)，后者是项目实例，不能据仓库记录推出现场行为。
 
 <strong>原文。</strong> RFC 8174 §2 限定采用该约定时大写关键词的特殊含义，普通文字也能表达规范要求。Essence 1.2 §§8.1、8.3、8.4 解释对象状态、工作与能力，§9.3.2.12 区分目的贡献、衔接与充分性，§9.3.4.7–11 区分工作类别与进入、完成条件。SPEM 2.0 §§13.7、14.2 允许复用内容在具体场合有不同关系。PROV-DM（2013）§5.1 的生成与使用可说明证据从何而来，不能保证它本身准确。
+
+[ISO 前言补充说明](https://www.iso.org/foreword-supplementary-information.html)解释 ISO 规范文本中的要求和建议。[英国政府 Functional Standards writing style guide §4](https://www.gov.uk/government/publications/handbook-for-standard-managers/functional-standards-writing-style-guide)给出了该类标准中 should 的遵循或说明约定。[常设规则的适用](PDLC-04-Practices#pdlc-s108a)由本书按具体权源建模。PROV-DM §5.2.4 将原始来源表述为实体间的关系。[跨环境接续](PDLC-04-Practices#pdlc-s110b)还要考虑时效、授权与真实取用，不能从来源关系直接推出这些结论。
+
+[DSH 的修订实例](PDLC-05-Decisions#pdlc-s134a)与上列 Agent Notes 写作说明分开解读。说明中的 implemented 结构要求保留取舍和后果，实例里的 Verification 是该件的写法，不能据此推定每份说明都有实测记录。
 
 <a name="pdlc-s261"></a>
 
