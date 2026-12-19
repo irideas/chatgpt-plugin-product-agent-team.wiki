@@ -57,7 +57,10 @@
 
 - <strong>Norm　规范</strong>　对特定主体或对象施加的应然约束。<strong>Standard　标准</strong>　共同使用的成体系规定或准则，须分清其内部要求与建议及外部采用效力。见[规范的语义、采纳与履行](PDLC-04-Practices#pdlc-s107)。
 - <strong>Practice　实践</strong>　可复用、能被反证的一类专业做法。<strong>Method　方法</strong>　围绕目的组织并衔接的实践。<strong>Technique　技术</strong>　解决其中某项专业难题的手段。<strong>Procedure　规程</strong>　明确条件下可重复执行的行动及例外规定。<strong>Guideline　指南</strong>　解释做法和取舍的材料。见[专业知识](PDLC-04-Practices#pdlc-s106)和[整体解释力](PDLC-04-Practices#pdlc-s112)。
-- <strong>Skill　技能</strong>　能在特定条件下运用知识的本领。作为可分发资产时则指封装的指导与资源。<strong>Competence　胜任</strong>　有证据支持在特定条件下承担一组责任的能力。<strong>Autonomy　自主程度</strong>　在人机分工中可由智能体自行完成或决定到哪里。见[能力与监督](PDLC-06-Competence#pdlc-s216)及[三项研究关系图](PDLC-04-Practices#pdlc-s126)。
+- <strong>Skill　技能</strong>　能在特定条件下运用知识的本领。作为可分发资产时则指封装的指导与资源。<strong>Competence　胜任</strong>　有证据支持在特定条件下承担一组责任的能力。见[能力与监督](PDLC-06-Competence#pdlc-s216)及[三项研究关系图](PDLC-04-Practices#pdlc-s126)。
+- <strong>Autonomy　自主程度</strong>　就指定工作项、用途与终点，区分谁形成成果、谁能让它生效、何时必须交人。见[本书 PAT L0–L5](PDLC-06-Competence#pdlc-s216a)与[AWS L0–L3 的原义](PDLC-06-Competence#pdlc-s216b)，两套编号不可互换。
+- <strong>AI Coverage　AI 覆盖范围</strong>　参与哪些角色、阶段和交接。<strong>Organizational Readiness　组织准备度</strong>　人员、治理、资料、技术与文化能否支撑这种安排。两者都不能授予行动权限。见[覆盖、准备与成效](PDLC-06-Competence#pdlc-s216b)。
+- <strong>Human Oversight　人工监督</strong>　人能据原件在必要时拒收、阻止或接管。见[采用与代执行](PDLC-06-Competence#pdlc-s216c)、[分段授权与影子运行](PDLC-06-Competence#pdlc-s216d)及[例外与恢复](PDLC-06-Competence#pdlc-s216e)。
 
 <a name="pdlc-s254"></a>
 

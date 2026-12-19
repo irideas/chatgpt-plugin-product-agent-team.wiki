@@ -35,6 +35,7 @@
   - [跨阶段的保护与可用性](PDLC-06-Protection#pdlc-s185)
   - [Web 产品中的人、界面、数据与服务](PDLC-06-Web#pdlc-s198)
   - [人机协作、能力评价与监督](PDLC-06-Competence#pdlc-s216)
+    - [AI 参与的六种分工](PDLC-06-Competence#pdlc-s216a) · [逐件审核与代执行](PDLC-06-Competence#pdlc-s216c) · [分段预授权与界内端到端](PDLC-06-Competence#pdlc-s216d)
 - [第七编 运行、演进与连续责任](PDLC-07-Operations#pdlc-s222)
 - [分类术语与定义索引](PDLC-Glossary#pdlc-s249)
 - [References · 出处与适用范围](PDLC-References#pdlc-s256)
