@@ -2,7 +2,7 @@
 
 [回到第一册](PDLC-Book)
 
-- [从一句愿望到可用的 Web 产品](PDLC-Talk-Intent-to-Web)：从 Personal Agent 协作的现实问题进入，Web 贯穿，用专业知识解释如何形成、验证和延续承诺。
-- [一间会议室怎样才算真的约成](PDLC-Talk-Room-Booking)：同一领域体系的独立演讲，通过一个完整的假设产品逐步揭示关键分岔。
+- [主讲：从一句愿望到可用的 Web 软件产品](PDLC-Talk-Intent-to-Web)：从 Personal Agent 接住想法讲起，用 Web 软件产品贯穿，解释委托、组织、本书的 PDLC 领域模型，以及如何查明产品结果是否真的成立。
+- [案例：一间会议室怎样才算真的约成](PDLC-Talk-Room-Booking)：以一个假设的 Web 软件产品独立推演申请、分配、确认、迟到取消、实际使用与持续责任。没有实施、预约、试运行或上线。
 
-二者共用第一册的领域模型与术语。附录提供逐页内容、讲者提示和画面说明便于制作、复用和回查；它不是插件说明，不把假设案例当作已执行的产品工作。
+两套宣讲共用第一册的定义与权源模型。要查某一判据，可直接进入[成员与任职](PDLC-02-Organization#pdlc-s024a)、[澄清与正向表达](PDLC-02-Organization#pdlc-s027a)、[回执与工作状态](PDLC-02-Organization#pdlc-s029a)、[业务状态与可作的行动](PDLC-06-Architecture-and-Data#pdlc-s157a)、[团队能力评价](PDLC-06-Competence#pdlc-s221a)或[恢复与实际接续](PDLC-07-Operations#pdlc-s229a)。每页有核心判断、可见内容、画面说明、讲者提示和回链；议题只在有帮助时引入外部规范，不把任何一份产品样例当成强制标准。
